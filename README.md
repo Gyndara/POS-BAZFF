@@ -107,13 +107,3 @@ POS-BAZFF/
 3. Tambahkan ukuran di **Size Data**, lalu produk di **Add Product**.
 4. Untuk transaksi, pilih produk dari **Home**, masukkan ke keranjang, lalu klik **Pay** dan isi nominal pembayaran.
 5. Struk berisi nominal bayar dan kembalian, dan transaksi tercatat di **Transaction Data**.
-
-## Pengembang
-
-Repositori: [Gyndara/pbo](https://github.com/Gyndara/pbo)
-
-Anggota: `<tambahkan nama anggota kelompok>`
-
-## Lisensi
-
-`<tentukan lisensi, atau hapus bagian ini>`
